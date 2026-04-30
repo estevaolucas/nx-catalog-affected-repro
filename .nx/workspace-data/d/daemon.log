@@ -1,0 +1,106 @@
+[NX v22.7.0 Daemon Client] - 2026-04-30T19:31:56.421Z - [Client] Starting new daemon server in background
+[NX v22.7.0 Daemon Client] - 2026-04-30T19:31:56.424Z - [Client] Waiting for server (max: 6000 attempts, 10ms interval)
+[NX v22.7.0 Daemon Server] - 2026-04-30T19:31:56.902Z - New daemon starting from: /private/tmp/nx-catalog-repro/node_modules/.pnpm/nx@22.7.0/node_modules/nx/dist/src/daemon/server/server.js
+[NX v22.7.0 Daemon Server] - 2026-04-30T19:31:56.903Z - New daemon __dirname: /private/tmp/nx-catalog-repro/node_modules/.pnpm/nx@22.7.0/node_modules/nx/dist/src/daemon/server
+[NX v22.7.0 Daemon Server] - 2026-04-30T19:31:56.903Z - New daemon nxVersion: 22.7.0
+[NX v22.7.0 Daemon Server] - 2026-04-30T19:31:56.903Z - New daemon getInstalledNxVersion(): 22.7.0
+[NX v22.7.0 Daemon Server] - 2026-04-30T19:31:56.905Z - Time taken for 'workspace context init' 0.8886660000000006ms
+[NX v22.7.0 Daemon Server] - 2026-04-30T19:31:56.906Z - [Server] Starting outdated check interval (20ms)
+[NX v22.7.0 Daemon Server] - 2026-04-30T19:31:56.907Z - Started listening on: /private/tmp/6c0abbf38ae9162b5c24/d.sock
+[NX v22.7.0 Daemon Server] - 2026-04-30T19:31:56.908Z - [WATCHER]: Subscribed to changes within: /private/tmp/nx-catalog-repro (native)
+[NX v22.7.0 Daemon Server] - 2026-04-30T19:31:56.908Z - [LATEST-NX]: Pulling latest Nx...
+Fetching nx...
+[NX v22.7.0 Daemon Client] - 2026-04-30T19:31:56.910Z - [Client] Server available
+[NX v22.7.0 Daemon Client] - 2026-04-30T19:31:56.910Z - [Client] Daemon server started, pid=90597
+[NX v22.7.0 Daemon Client] - 2026-04-30T19:31:56.910Z - [Messenger] Setting up socket listeners
+[NX v22.7.0 Daemon Client] - 2026-04-30T19:31:56.910Z - [Messenger] listen() complete
+[NX v22.7.0 Daemon Server] - 2026-04-30T19:31:56.913Z - [AI-AGENTS]: Starting agent configuration status computation
+[NX v22.7.0 Daemon Server] - 2026-04-30T19:31:56.914Z - Established a connection. Number of open connections: 1
+[NX v22.7.0 Daemon Server] - 2026-04-30T19:31:56.915Z - Established a connection. Number of open connections: 2
+[NX v22.7.0 Daemon Server] - 2026-04-30T19:31:56.915Z - Closed a connection. Number of open connections: 1
+[NX v22.7.0 Daemon Client] - 2026-04-30T19:31:56.926Z - [Messenger] Sending message type: REQUEST_PROJECT_GRAPH
+[NX v22.7.0 Daemon Client] - 2026-04-30T19:31:56.926Z - [Messenger] Message sent
+[NX v22.7.0 Daemon Server] - 2026-04-30T19:31:56.927Z - Received raw message of length 10182
+[NX v22.7.0 Daemon Server] - 2026-04-30T19:31:56.927Z - Received json message of type REQUEST_PROJECT_GRAPH
+[NX v22.7.0 Daemon Server] - 2026-04-30T19:31:56.928Z - [REQUEST]: Client Request for Project Graph Received
+[isolated-plugin] spawned worker for "/private/tmp/nx-catalog-repro/node_modules/.pnpm/nx@22.7.0/node_modules/nx/dist/src/plugins/js" (pid: 90604, socket: /private/tmp/plugin90597-0-479.571542.sock)
+[isolated-plugin] spawned worker for "/private/tmp/nx-catalog-repro/node_modules/.pnpm/nx@22.7.0/node_modules/nx/dist/src/plugins/package-json" (pid: 90605, socket: /private/tmp/plugin90597-1-480.891333.sock)
+[isolated-plugin] spawned worker for "/private/tmp/nx-catalog-repro/node_modules/.pnpm/nx@22.7.0/node_modules/nx/dist/src/plugins/project-json/build-nodes/project-json" (pid: 90606, socket: /private/tmp/plugin90597-2-481.942042.sock)
+[NX v22.7.0 Daemon Server] - 2026-04-30T19:31:56.932Z - Time taken for 'loadSpecifiedNxPlugins' 3.4290410000000406ms
+[NX v22.7.0 Daemon Server] - 2026-04-30T19:31:56.966Z - [WATCHER]: Processing file changes in outputs
+[isolated-plugin] connected to worker for "/private/tmp/nx-catalog-repro/node_modules/.pnpm/nx@22.7.0/node_modules/nx/dist/src/plugins/js" (pid: 90604)
+[NX v22.7.0 Daemon Server] - 2026-04-30T19:31:57.068Z - Time taken for 'start-plugin-worker:/private/tmp/nx-catalog-repro/node_modules/.pnpm/nx@22.7.0/node_modules/nx/dist/src/plugins/js' 138.56508300000002ms
+[plugin-worker] "/private/tmp/nx-catalog-repro/node_modules/.pnpm/nx@22.7.0/node_modules/nx/dist/src/plugins/js" (pid: 90604) listening on /private/tmp/plugin90597-0-479.571542.sock
+[plugin-worker] "/private/tmp/nx-catalog-repro/node_modules/.pnpm/nx@22.7.0/node_modules/nx/dist/src/plugins/js" (pid: 90604) connected
+Time taken for 'plugin worker 90604 code loading' 87.70375ms
+[plugin-worker] "/private/tmp/nx-catalog-repro/node_modules/.pnpm/nx@22.7.0/node_modules/nx/dist/src/plugins/package-json" (pid: 90605) listening on /private/tmp/plugin90597-1-480.891333.sock
+Time taken for 'plugin worker 90605 code loading' 87.25649999999999ms
+[plugin-worker] "/private/tmp/nx-catalog-repro/node_modules/.pnpm/nx@22.7.0/node_modules/nx/dist/src/plugins/project-json/build-nodes/project-json" (pid: 90606) listening on /private/tmp/plugin90597-2-481.942042.sock
+Time taken for 'plugin worker 90606 code loading' 88.27699999999999ms
+[isolated-plugin] connected to worker for "/private/tmp/nx-catalog-repro/node_modules/.pnpm/nx@22.7.0/node_modules/nx/dist/src/plugins/package-json" (pid: 90605)
+[NX v22.7.0 Daemon Server] - 2026-04-30T19:31:57.089Z - Time taken for 'start-plugin-worker:/private/tmp/nx-catalog-repro/node_modules/.pnpm/nx@22.7.0/node_modules/nx/dist/src/plugins/package-json' 158.84020800000008ms
+[isolated-plugin] connected to worker for "/private/tmp/nx-catalog-repro/node_modules/.pnpm/nx@22.7.0/node_modules/nx/dist/src/plugins/project-json/build-nodes/project-json" (pid: 90606)
+[NX v22.7.0 Daemon Server] - 2026-04-30T19:31:57.089Z - Time taken for 'start-plugin-worker:/private/tmp/nx-catalog-repro/node_modules/.pnpm/nx@22.7.0/node_modules/nx/dist/src/plugins/project-json/build-nodes/project-json' 158.026ms
+[plugin-worker] "/private/tmp/nx-catalog-repro/node_modules/.pnpm/nx@22.7.0/node_modules/nx/dist/src/plugins/package-json" (pid: 90605) connected
+[plugin-worker] "/private/tmp/nx-catalog-repro/node_modules/.pnpm/nx@22.7.0/node_modules/nx/dist/src/plugins/project-json/build-nodes/project-json" (pid: 90606) connected
+[plugin-worker] "/private/tmp/nx-catalog-repro/node_modules/.pnpm/nx@22.7.0/node_modules/nx/dist/src/plugins/js" (pid: 90604) loaded successfully
+[NX v22.7.0 Daemon Server] - 2026-04-30T19:31:57.112Z - Time taken for 'Load Nx Plugin: /private/tmp/nx-catalog-repro/node_modules/.pnpm/nx@22.7.0/node_modules/nx/dist/src/plugins/js' 183.65645800000004ms
+[plugin-worker] "/private/tmp/nx-catalog-repro/node_modules/.pnpm/nx@22.7.0/node_modules/nx/dist/src/plugins/project-json/build-nodes/project-json" (pid: 90606) loaded successfully
+[NX v22.7.0 Daemon Server] - 2026-04-30T19:31:57.122Z - Time taken for 'Load Nx Plugin: /private/tmp/nx-catalog-repro/node_modules/.pnpm/nx@22.7.0/node_modules/nx/dist/src/plugins/project-json/build-nodes/project-json' 193.320542ms
+[plugin-worker] "/private/tmp/nx-catalog-repro/node_modules/.pnpm/nx@22.7.0/node_modules/nx/dist/src/plugins/package-json" (pid: 90605) loaded successfully
+[NX v22.7.0 Daemon Server] - 2026-04-30T19:31:57.123Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v22.7.0 Daemon Server] - 2026-04-30T19:31:57.123Z - [REQUEST]: 
+[NX v22.7.0 Daemon Server] - 2026-04-30T19:31:57.123Z - [REQUEST]: 
+[NX v22.7.0 Daemon Server] - 2026-04-30T19:31:57.124Z - No files changed, but no in-memory cached project graph found. Recomputing it...
+[NX v22.7.0 Daemon Server] - 2026-04-30T19:31:57.124Z - Streaming message to client: progress update for topic graph-construction
+[NX v22.7.0 Daemon Client] - 2026-04-30T19:31:57.125Z - [Messenger] Received message, length: 47
+[NX v22.7.0 Daemon Server] - 2026-04-30T19:31:57.126Z - Time taken for 'loadDefaultNxPlugins' 195.04908399999994ms
+[NX v22.7.0 Daemon Server] - 2026-04-30T19:31:57.126Z - Time taken for 'Load Nx Plugin: /private/tmp/nx-catalog-repro/node_modules/.pnpm/nx@22.7.0/node_modules/nx/dist/src/plugins/package-json' 194.72520799999995ms
+[NX v22.7.0 Daemon Server] - 2026-04-30T19:31:57.126Z - Time taken for 'hash changed files from watcher' 0.062374999999974534ms
+[isolated-plugin] shutting down worker for "nx/core/project-json" after createNodes
+[NX v22.7.0 Daemon Server] - 2026-04-30T19:31:57.127Z - Streaming message to client: progress update for topic graph-construction
+[NX v22.7.0 Daemon Client] - 2026-04-30T19:31:57.127Z - [Messenger] Received message, length: 153
+[isolated-plugin] shutting down worker for "nx/core/package-json" after createNodes
+[NX v22.7.0 Daemon Server] - 2026-04-30T19:31:57.132Z - Streaming message to client: progress update for topic graph-construction
+[NX v22.7.0 Daemon Client] - 2026-04-30T19:31:57.132Z - [Messenger] Received message, length: 112
+Time taken for 'nx/js/dependencies-and-lockfile:createNodes' 12.37299999999999ms
+[NX v22.7.0 Daemon Server] - 2026-04-30T19:31:57.140Z - Streaming message to client: progress update for topic graph-construction
+[NX v22.7.0 Daemon Client] - 2026-04-30T19:31:57.141Z - [Messenger] Received message, length: 47
+[NX v22.7.0 Daemon Server] - 2026-04-30T19:31:57.152Z - Streaming message to client: progress update for topic graph-construction
+[NX v22.7.0 Daemon Client] - 2026-04-30T19:31:57.152Z - [Messenger] Received message, length: 47
+[NX v22.7.0 Daemon Server] - 2026-04-30T19:31:57.152Z - Time taken for 'build-project-configs' 19.359332999999992ms
+[NX v22.7.0 Daemon Server] - 2026-04-30T19:31:57.152Z - Time taken for 'createNodes:merge' 2.8661670000000186ms
+[NX v22.7.0 Daemon Server] - 2026-04-30T19:31:57.152Z - Time taken for 'native-file-deps' 0.006542000000081316ms
+[NX v22.7.0 Daemon Server] - 2026-04-30T19:31:57.152Z - Time taken for 'get-workspace-files' 0.2413330000000542ms
+[NX v22.7.0 Daemon Server] - 2026-04-30T19:31:57.152Z - Time taken for 'get-all-workspace-files' 0.01824999999996635ms
+[NX v22.7.0 Daemon Server] - 2026-04-30T19:31:57.152Z - Time taken for 'read cache' 0.06129199999998036ms
+Time taken for 'build typescript dependencies' 2.0131669999999815ms
+[isolated-plugin] shutting down worker for "nx/js/dependencies-and-lockfile" after createDependencies
+[NX v22.7.0 Daemon Server] - 2026-04-30T19:31:57.158Z - Streaming message to client: progress update for topic graph-construction
+[NX v22.7.0 Daemon Client] - 2026-04-30T19:31:57.158Z - [Messenger] Received message, length: 47
+[NX v22.7.0 Daemon Server] - 2026-04-30T19:31:57.159Z - [SYNC]: collect registered sync generators
+[NX v22.7.0 Daemon Server] - 2026-04-30T19:31:57.161Z - Wrote project graph cache to /private/tmp/nx-catalog-repro/.nx/workspace-data/project-graph.json
+[NX v22.7.0 Daemon Server] - 2026-04-30T19:31:57.161Z - Serializing response for REQUEST_PROJECT_GRAPH message in json mode
+[NX v22.7.0 Daemon Server] - 2026-04-30T19:31:57.161Z - Responding to REQUEST_PROJECT_GRAPH message
+[NX v22.7.0 Daemon Server] - 2026-04-30T19:31:57.161Z - [REQUEST]: Responding to the client. project-graph
+[NX v22.7.0 Daemon Server] - 2026-04-30T19:31:57.162Z - Time taken for 'total for creating and serializing project graph' 233.57799999999997ms
+[NX v22.7.0 Daemon Server] - 2026-04-30T19:31:57.162Z - Time taken for 'total execution time for createProjectGraph()' 8.996874999999932ms
+[NX v22.7.0 Daemon Server] - 2026-04-30T19:31:57.162Z - Time taken for 'createDependencies' 7.255792000000042ms
+[NX v22.7.0 Daemon Server] - 2026-04-30T19:31:57.162Z - Time taken for 'nx/js/dependencies-and-lockfile:createDependencies' 7.044125000000008ms
+[NX v22.7.0 Daemon Server] - 2026-04-30T19:31:57.162Z - Time taken for 'createMetadata' 0.007749999999987267ms
+[NX v22.7.0 Daemon Server] - 2026-04-30T19:31:57.162Z - Time taken for 'serialize graph' 0.26400000000001ms
+[NX v22.7.0 Daemon Server] - 2026-04-30T19:31:57.162Z - Time taken for 'write cache' 1.3594580000000178ms
+[NX v22.7.0 Daemon Server] - 2026-04-30T19:31:57.162Z - Done responding to the client project-graph
+[NX v22.7.0 Daemon Server] - 2026-04-30T19:31:57.162Z - Handled json message REQUEST_PROJECT_GRAPH. Handling time: 233. Response time: 1.
+[NX v22.7.0 Daemon Client] - 2026-04-30T19:31:57.162Z - [Messenger] Received message, length: 144170
+[NX v22.7.0 Daemon Server] - 2026-04-30T19:31:57.482Z - Closed a connection. Number of open connections: 0
+[NX v22.7.0 Daemon Server] - 2026-04-30T19:32:03.452Z - [LATEST-NX]: Successfully pulled latest Nx to /private/tmp/tmp-90597-kyJ4AchR17CX
+[NX v22.7.0 Daemon Server] - 2026-04-30T19:32:03.453Z - [NX-CONSOLE]: Using local implementation (NX_USE_LOCAL=true or inner call)
+DEBUG nx::native::ide::install: Detected editor: Unknown
+[NX v22.7.0 Daemon Server] - 2026-04-30T19:32:03.465Z - [NX-CONSOLE]: Console status check completed, shouldPrompt: false
+DEBUG nx::native::ide::install: Editor command 'code' is installed
+DEBUG nx::native::ide::install: Editor command 'code-insiders' not found
+DEBUG nx::native::ide::install: Checking if Nx Console extension is installed with: code --list-extensions
+DEBUG nx::native::ide::install: Nx Console extension is installed
+DEBUG nx::native::ide::install: Editor command 'cursor' is installed
+DEBUG nx::native::ide::install: Checking if Nx Console extension is installed with: cursor --list-extensions

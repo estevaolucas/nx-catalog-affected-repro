@@ -1,0 +1,118 @@
+{
+  "apps/app1": {
+    "root": [
+      "apps/app1/package.json",
+      "nx/core/package-json"
+    ],
+    "name": [
+      "apps/app1/package.json",
+      "nx/core/package-json"
+    ],
+    "tags": [
+      "apps/app1/package.json",
+      "nx/core/package-json"
+    ],
+    "tags.npm:public": [
+      "apps/app1/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups": [
+      "apps/app1/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js": [
+      "apps/app1/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageName": [
+      "apps/app1/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageVersion": [
+      "apps/app1/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.isInPackageManagerWorkspaces": [
+      "apps/app1/package.json",
+      "nx/core/package-json"
+    ],
+    "targets": [
+      "apps/app1/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.nx-release-publish": [
+      "apps/app1/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.nx-release-publish.executor": [
+      "apps/app1/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.nx-release-publish.dependsOn": [
+      "apps/app1/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.nx-release-publish.options": [
+      "apps/app1/package.json",
+      "nx/core/package-json"
+    ]
+  },
+  "apps/app2": {
+    "root": [
+      "apps/app2/package.json",
+      "nx/core/package-json"
+    ],
+    "name": [
+      "apps/app2/package.json",
+      "nx/core/package-json"
+    ],
+    "tags": [
+      "apps/app2/package.json",
+      "nx/core/package-json"
+    ],
+    "tags.npm:public": [
+      "apps/app2/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups": [
+      "apps/app2/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js": [
+      "apps/app2/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageName": [
+      "apps/app2/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageVersion": [
+      "apps/app2/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.isInPackageManagerWorkspaces": [
+      "apps/app2/package.json",
+      "nx/core/package-json"
+    ],
+    "targets": [
+      "apps/app2/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.nx-release-publish": [
+      "apps/app2/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.nx-release-publish.executor": [
+      "apps/app2/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.nx-release-publish.dependsOn": [
+      "apps/app2/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.nx-release-publish.options": [
+      "apps/app2/package.json",
+      "nx/core/package-json"
+    ]
+  }
+}

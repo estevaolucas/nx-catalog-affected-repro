@@ -1,0 +1,52 @@
+{
+  "version": "6.0",
+  "nxVersion": "22.7.0",
+  "pathMappings": {},
+  "nxJsonPlugins": [],
+  "pluginsConfig": {
+    "@nx/js": {
+      "projectsAffectedByDependencyUpdates": "auto"
+    }
+  },
+  "fileMap": {
+    "nonProjectFiles": [
+      {
+        "file": "nx.json",
+        "hash": "7801369318973333414"
+      },
+      {
+        "file": "package.json",
+        "hash": "13558500980112728292"
+      },
+      {
+        "file": "pnpm-lock.yaml",
+        "hash": "14986780799119422605"
+      },
+      {
+        "file": "pnpm-workspace.yaml",
+        "hash": "12824597646628563647"
+      }
+    ],
+    "projectFileMap": {
+      "@repro/app2": [
+        {
+          "file": "apps/app2/package.json",
+          "hash": "16767882162636910347",
+          "deps": [
+            "npm:lodash"
+          ]
+        }
+      ],
+      "@repro/app1": [
+        {
+          "file": "apps/app1/package.json",
+          "hash": "16606456663119864685",
+          "deps": [
+            "npm:lodash"
+          ]
+        }
+      ]
+    }
+  },
+  "externalNodesHash": "3943197611179512318"
+}
